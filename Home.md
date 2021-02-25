@@ -1,2 +1,4 @@
-###Introduction
-[Azarus]()
+## General Information
+* [About Azarus](https://github.com/Fondation-Azarus/Azarus-Plugins/wiki/Azuras)
+* [The Plugins](https://github.com/Fondation-Azarus/Azarus-Plugins/wiki/Azuras)
+## General Information
