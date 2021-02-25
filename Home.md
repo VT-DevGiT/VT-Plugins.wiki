@@ -3,7 +3,7 @@
 * [About Azarus](https://github.com/Fondation-Azarus/Azarus-Plugins/wiki/Azuras)
 * [The Plugins](https://github.com/Fondation-Azarus/Azarus-Plugins/wiki/General-Information-about-the-plugins)
 * [Bug Report]()
-## Plugin SetUp
+## Plugin Help
 * [CustomClass]()
 * [VT-079]()
 * [VT-079Command]()
@@ -20,7 +20,6 @@
 * [VT-079]()
 * [VT-939]()
 * [VT-Escape]()
-* [VT-Grenade]()
 * [VT-Grenade]()
 * [VT-PrgectX]()
 * [VT-Radio]()
