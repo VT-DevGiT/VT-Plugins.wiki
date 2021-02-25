@@ -1,6 +1,7 @@
 ### General Information about the plugins
 * CustomClass add new Class.
 *  VT-079 add new config for 079 and new and more complex way to confine it.
+*  VT-079Command add new command for 079ReWork.
 *  VT-939 [Better 939](https://github.com/iopietro/BetterScp939) of [Iopietro](https://github.com/iopietro) for Synapse.
 *  VT-DevHelp a plugin to help the developers of Azarus.
 *  VT-Escape add new Exit and config for main Exit.
