@@ -18,9 +18,7 @@
 ## Plugin Config
 * [CustomClass]()
 * [VT-079]()
-* [VT-079Command]()
 * [VT-939]()
-* [VT-DevHelp]()
 * [VT-Escape]()
 * [VT-Grenade]()
 * [VT-Grenade]()
