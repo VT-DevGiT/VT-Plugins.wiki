@@ -10,4 +10,4 @@
 *  VT-PrgectX add information to the intercom and commands.
 *  VT-Radio work in progress.
 *  VT-Reférence work in progress.
-*   VT-TrowIteam [ThrowItemsSL](https://github.com/RogerFK/ThrowItemsSL) of [RogerFK](https://github.com/RogerFK) for Synapse.
+*  VT-TrowIteam [ThrowItemsSL](https://github.com/RogerFK/ThrowItemsSL) of [RogerFK](https://github.com/RogerFK) for Synapse.
