@@ -1,5 +1,5 @@
-## CustomClassConfig
-new Class :
+## CustomClass
+ID class :
 | ID | Default Class Name | Statue Info |
 | :--: |:--: | :--: |
 | 100 | Concierge | finished |  
@@ -31,3 +31,4 @@ new Class :
 
 * SCP999 works but only if you deactivate anti cheat which is not recommended
 
+ Concierge : 
