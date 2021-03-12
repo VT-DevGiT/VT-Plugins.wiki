@@ -1,26 +1,24 @@
 
-## General Information
+## Information
 * [About Azarus](https://github.com/Fondation-Azarus/Azarus-Plugins/wiki/Azuras)
-* [The Plugins](https://github.com/Fondation-Azarus/Azarus-Plugins/wiki/General-Information-about-the-plugins)
-* [Bug Report]()
-## Plugin Help
+* [About Plugins](https://github.com/Fondation-Azarus/Azarus-Plugins/wiki/General-Information-about-the-plugins)
+* [About Bug Report]()
+## Plugin
 * [CustomClass]()
+* [JetonClassManger]()
 * [VT-079]()
 * [VT-079Command]()
 * [VT-939]()
 * [VT-DevHelp]()
 * [VT-Escape]()
 * [VT-Grenade]()
-* [VT-Grenade]()
+* [VT-IpLocker]()
+* [VT-KeyCard]()
 * [VT-PrgectX]()
-* [VT-Radio]()
 * [VT-TrowIteam]()
-## Plugin Config
-* [CustomClass]()
-* [VT-079]()
-* [VT-939]()
-* [VT-Escape]()
-* [VT-Grenade]()
-* [VT-PrgectX]()
 * [VT-Radio]()
-* [VT-TrowIteam]()
+* [VT-MTF]()
+* [VT-Reférance]()
+
+
+
