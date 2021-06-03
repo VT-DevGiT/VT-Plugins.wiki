@@ -1,6 +1,6 @@
 
 ## Information
-* [About Plugins](https://github.com/Fondation-Azarus/Azarus-Plugins/wiki/General-Information-about-the-plugins)
+* [About Plugins Installation]()
 * [About Bug Report]()
 ## Plugin
 * [Common Utils]()
