@@ -9,7 +9,7 @@
 * [VT-939]()
 * [VT-Alfa-1]()
 * [VT-AndersonRobotic]()
-* [VT-CustomClass]()
+* [VT-CustomClass](https://github.com/warquys/VT-Plugins/wiki/VT-CustomClass)
 * [VT-DevHelp]()
 * [VT-Door]()
 * [VT-Escape]()
