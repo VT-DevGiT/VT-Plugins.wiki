@@ -7,25 +7,37 @@
 | 102 | ScientifiqueSuperviseur | finished |  
 | 103 | DirecteurSite | finished |  
 | 104 | Technicien | finished |  
-| 105 | NTFExpertReconfinement | finished |  
-| 106 | NTFExpertPyrotechnie | finished |  
-| 107 | NTFInfirmier | finished |  
-| 108 | NTFVirologue | finished |  
-| 109 | RoboticTacticalUnity | finished |  
-| 110 | ICMastodonte | finished |  
-| 111 | CHIExpertPyrotechnie | finished |
-| 112 | CHILeader | finished |  
-| 113 | CHIHacker | finished |  
-| 114 | CHIKamikaze | finished |  
-| 115 | CHIIntrus | finished | 
-| 116 | CHISpy | finished |   
-| 117 | SCP507 | finished |  
-| 118 | SCP008 | finished |  
-| 119 | SCP966 | finished |  
-| 120 | SCP999 | SizeBug | 
-| 121 | SCP682 | not finished |
-| 122 | SCP1048 | not finished |
-| 123 | SCP953 | not finished |
+| 105 | NtfSergent | finished |  
+| 106 | NtfCapitaine | finished |  
+| 107 | NtfLieutenantColonel | finished |  
+| 108 | NtfExpertReconfinement | finished |  
+| 109 | NtfExpertPyrotechnie | finished |  
+| 110 | NtfInfirmier | finished |  
+| 111 | NtfVirologue | finished |  
+| 112 | FoundationUTR | finished |  
+| 113 | ICMastodonte | finished |  
+| 114 | ChiExpertPyrotechnie | finished |
+| 115 | ChiLeader | finished |  
+| 116 | ChiHacker | finished |  
+| 117 | ChiKamikaze | finished |  
+| 118 | ChiIntrus | finished | 
+| 119 | ChiSpy | finished |   
+| 120 | ChiInfirmier | finished |
+| 121 | SCP507 | finished |  
+| 122 | SCP008 | finished |  
+| 123 | SCP966 | finished |  
+| 124 | SCP999 | SizeBug | 
+| 125 | SCP682 | not finished |
+| 126 | SCP1048 | not finished |
+| 127 | SCP1048A | not finished |
+| 128 | SCP1048B | not finished |
+| 129 | SCP1048C | not finished |
+| 130 | SCP1048D | not finished |
+| 131 | SCP953 | not finished |
+| 132 | SCP166 | finished ? |
+| 133 | AndersonUTRheavy | finished |
+| 134 | AndersonUTRlight | finished |
+| 134 | AndersonUTRlight | finished |
 | 119 | Staff | Work in porgres | 
 | 200 | TestClass | DebugClass |
 
