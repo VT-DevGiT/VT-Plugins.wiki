@@ -1,11 +1,10 @@
-## CustomClass
-### ID class :
+### Genral Info of the Class :
 | ID | Default Class Name | Statue Info | Team | 
 | :--: |:--: | :--: | :--: |  
 | 100 | Concierge | finished | RSC |  
 | 101 | GardeSuperviseur | finished | MTF |  
 | 102 | ScientifiqueSuperviseur | finished | RSC |  
-| 103 | DirecteurSite | finished | RSC |  
+| 103 | DirecteurSite | finished | VIP |  
 | 104 | Technicien | finished | RSC |  
 | 105 | NtfSergent | finished | MTF |  
 | 106 | NtfCapitaine | finished | MTF |  
@@ -44,46 +43,49 @@
 | 200 | TestClass | DebugClass | RIP |
 | 201| Class201 | disabled | NONE |
 
-### Role:
-* Concierge :
-* GardeSuperviseur :
-* ScientifiqueSuperviseur :
-* DirecteurSite :
-* Technicien :
-* NtfSergent :
-* NtfCapitaine :
-* NtfLieutenantColonel :
-* NtfExpertReconfinement :
-* NtfExpertPyrotechnie :
-* NtfInfirmier :
-* NtfVirologue :
-* FoundationUTR: 
-* ICMastodonte :
-* ChiExpertPyrotechnie :
-* ChiLeader :
-* ChiHacker :
-* ChiKamikaze :
-* ChiIntrus :
-* ChiSpy :
-* ChiInfirmier :
-* SCP507 :
-* SCP008 :
-* SCP966 :
-* SCP999 :
-* SCP682 :
-* SCP1048 :
+### class Desction :
+* Concierge : a simple concierge, it's a class D with scientists, his power is to remove the corpse.
+* GardeSuperviseur : Supervisor Guard, the chef of the guard, he is better equipped and manage the other garde.
+* ScientifiqueSuperviseur : Supervisor Scientist, the chef of the Scientist, better key card.
+* DirecteurSite : the site manager is the most important person on the site.
+* Technicien : just a Technician, he can borrow the ventilation because he knows them well.
+* NtfSergent : the Sergeant a Cadet+. (NTF Respawn)
+* NtfCapitaine : the Captain a Lieutenant+. (NTF Respawn)
+* NtfLieutenantColonel : the Lieutenant Colonel a Commander+. ! (NTF Respawn)
+* NtfExpertReconfinement : a Lieutenant but he doesn't get triggered by 096 at him that he doesn't attack him. (NTF Respawn)
+* NtfExpertPyrotechnie : a Lieutenant but he likes who's doing "Boom" because for him he's not doing anything. (NTF Respawn)
+* NtfInfirmier : a Lieutenant but but can resurrect the dead. (NTF Respawn)
+* NtfVirologue : a Lieutenant but uses for stop 008. (NTF Respawn)
+* MTFUTR : a UTR is a big war robot from the future! (NTF Respawn)
+* FoundationUTR : the UTR of the Foundation is a defense robot to defend the site.
+* ICMastodonte : the Mastodon a big guy who is tough. He has plates of armor, he cannot heal himself except if he takes them off. (CHI Respawn)
+* ChiExpertPyrotechnie : the Ntf Pyrotechnics Expert but for the CHI. (CHI Respawn)
+* ChiLeader : The commander of the Chaos Insurgency. He can call a reinforcements. (CHI Respawn)
+* ChiHacker : Neerd. he can Hack Door, light and CASSIE (for MTF Repsawn). (CHI Respawn)
+* ChiKamikaze : kamikaze : go "BOOM" ! (CHI Respawn)
+* ChiIntrus : He is present at the start of the round.
+* ChiSpy : A SUS cadet... (MTF Respawn)
+* ChiInfirmier : the medic of the CHI like "MTFInfirmier". (CHI Respawn)
+* SCP507 : a guy who teleports himself every time.
+* SCP008 : a zombie who when he crosses a corpse can resurrect him into a new SCP-008.
+* SCP966 : a invisible zombie !
+* SCP999 : an invisible player who is just there...
+* SCP682 : hu... no this time sory.
+* SCP1048 : 
 * SCP1048A :
 * SCP1048B :
 * SCP1048C :
 * SCP1048D :
 * SCP953 :
-* SCP166 :
-* AndersonUTRheavy :
-* AndersonUTRlight :
-* GardePrison :
-* ZoneManager :
-* MTFUTR :
-* ZoneManager :
-* Staff :
-* TestClass : 
-* Class201 :
+* SCP166 : a little special... (I advise against)
+* AndersonUTRheavy : an extension for the Anderson-Robotic plugin.
+* AndersonUTRlight : an extension for the Anderson-Robotic plugin.
+* GardePrison : a guard for class D.
+* ZoneManager : as its name suggests.
+* Staff : an invisible class which only it can see the invisible, it has the activated noclipe and the godmod.
+* TestClass : a TestClass for Test.
+* Class201 : The first class juste her for stayed there.
+
+### Config 
+I advise to take only the classes that interest you (not all) also check the config of the inventory it is possible that some custom items are present. 
+each role has its own config. You can change its name, spawn chance rate and max number in a game and others ...
