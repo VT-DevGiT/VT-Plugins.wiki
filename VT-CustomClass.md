@@ -37,11 +37,13 @@
 | 132 | SCP166 | finished ? |
 | 133 | AndersonUTRheavy | finished |
 | 134 | AndersonUTRlight | finished |
-| 134 | AndersonUTRlight | finished |
-| 119 | Staff | Work in porgres | 
+| 134 | GardePrison | finished |
+| 134 | ZoneManager | finished |
+| 134 | MTFUTR | finished |
+| 134 | ZoneManager | finished |
+| 119 | Staff | finished | 
 | 200 | TestClass | DebugClass |
-
-* SCP999 works but only if you deactivate anti cheat which is not recommended
+| 201| Class201 | disabled |
 
 ### Role:
 * Concierge : the janitor is with the scientists, he is represented by a class D. Its objective is to evacuated.
