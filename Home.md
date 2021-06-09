@@ -1,6 +1,6 @@
 
 ## Information
-* [About Plugins Installation]()
+* [About Plugins Installation](https://github.com/warquys/VT-Plugins/wiki/About-Installation)
 * [About Bug Report]()
 ## Plugin
 * [Common Utils]()
