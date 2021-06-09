@@ -4,7 +4,7 @@
 * [About Bug Report]()
 ## Plugin
 * [Common Utils]()
-* [VT-079]()
+* [VT-079](https://github.com/warquys/VT-Plugins/wiki/VT-079)
 * [VT-079Command]()
 * [VT-939]()
 * [VT-Alfa-1]()
